@@ -1,0 +1,19 @@
+{
+  "name": "teht-1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "ravintola.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "Eemeli Latva-aho",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  }
+}
